@@ -1,11 +1,11 @@
 <h1 align="center">GasIt</h1>
 
-LOGO.jpeg
-
+<p align="center">[[images/gasit.jpeg]]<p>
 
 <p align="justify">Bem vindos a Wiki do software Gasit, um projeto idealizado e desenvolvido por estudantes do curso de Engenharia de Software da UnB-Gama na disciplina de Desenvolvimento de Software.
 
-## Equipe
+## Equipe   
+<p align="center"><img src="https://raw.githubusercontent.com/wiki/roginaldosemog/gasit/images/LOGO.jpeg" width="250px"></p>
 
 | Membro                                 | Email                                   | GitHub          |
 |----------------------------------------|-----------------------------------------|-----------------|
