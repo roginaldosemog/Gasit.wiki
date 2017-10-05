@@ -1,0 +1,18 @@
+<h1 align="center">GasIt</h1>
+
+LOGO.jpeg
+
+
+<p align="justify">Bem vindos a Wiki do software Gasit, um projeto idealizado e desenvolvido por estudantes do curso de Engenharia de Software da UnB-Gama na disciplina de Desenvolvimento de Software.
+
+## Equipe
+
+| Membro                                 | Email                                   | GitHub          |
+|----------------------------------------|-----------------------------------------|-----------------|
+| Igor Aragão Gomes                      | roginaldosemog@gmail.com                | roginaldosemog  |
+| Bruno Pereira Camargo                  | brunocamargope@gmail.com                | chester00       |
+| Mateus Alves Mendes Assunção           | mateus.but@gmail.com                    | tetasl          |
+| Miguel Henrique de Oliveira Alves      | miguelhenriquealvesdeoliveira@gmail.com | Miguel-Alves    |
+| André Lucas Ferreira Lemos de Souza    | andre.lucas.lemos@hotmail.com           | andrelucasf     |
+| Marcos Felippe Dos Santos Vieira Alves | mfelippe.bsb@hotmail.com                | mfelippe        |
+| Samuel de Souza Barros                 | samukassobarros@gmail.com               | samuelssbbarros |
