@@ -8,7 +8,12 @@
 # 1.Introdução
 
 ## 1.1 Propósito
-<p align = "justify">Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do software. Serão explicitados os aspectos principais desse processo, mostrando seus pontos vitais e as técnicas de execução, a fim de obter uma melhor compreensão do projeto como um todo e ajudar a diminuir os riscos.
+<p align = "justify">O aplicativo “GASIT” tem como objetivo facilitar o processo de escolha de postos para abastecer. Após abrir o app o usuário terá duas opções, cadastro (via facebook ou google+) e ingresso no app.
+<p align = "justify">Devido a falta de uma plataforma que possibilite uma rápida pesquisa nos preços de gasolina em postos ao redor, várias vezes nossos usuários em potencial (motoristas), acabam abastecendo em postos cujo o preço está mais caro.
+
+<p align = "justify">Com o aplicativo o usuário poderá selecionar a distância máxima ou mínima em km ao seu redor, para assim conseguir pesquisar os preços dos postos próximos e decidir aonde abastecerá. Existe o interesse em aprimorar várias funções do app, mas a princípio o foco será no completo funcionamento das funções básicas sem bugs.
+<p align = "justify">O aplicativo “GASIT” é, em resumo, um facilitador no processo para a escolha do posto no qual o usuário vai abastecer.
+
 
 ## 1.2 Requisitos Funcionais
 | Identificador | Descrição                                                                                                                       | Prioridade | Depende de |
