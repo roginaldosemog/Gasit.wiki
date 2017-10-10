@@ -15,6 +15,5 @@
 | Miguel Henrique de Oliveira Alves      | miguelhenriquealvesdeoliveira@gmail.com | [@Miguel-Alves](https://github.com/Miguel-Alves)    |
 | André Lucas Ferreira Lemos de Souza    | andre.lucas.lemos@hotmail.com           | [@andrelucasf](https://github.com/andrelucasf)     |
 | Marcos Felippe Dos Santos Vieira Alves | mfelippe.bsb@hotmail.com                | [@mfelippe](https://github.com/mfelippe)        |
-| Samuel de Souza Barros                 | samukassobarros@gmail.com               | [@samuelssbbarros](https://github.com/samuelssbbarros) |
 
 <p align="center"><img src="https://raw.githubusercontent.com/wiki/roginaldosemog/gasit/images/LOGO.jpeg" width="250px"></p>
