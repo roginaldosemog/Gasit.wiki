@@ -24,7 +24,7 @@
 | RF04          | O sistema deve permitir que usuários logados sejam capazes de cadastrar um novo posto, e o preço da gasolina no mesmo.          | Alta       | RF01       |
 | RF05          | O sistema deve permitir que usuários logados sejam capazes de alterar o preço da gasolina em um posto já cadastrado.            | Alta       | RF04       |
 | RF06          | O sistema deve organizar a lista, por proximidade ou por menor preço. Sendo a ordem escolhida pelo usuário.                     | Média      | RF03       |
-| RF07          | O sistema deve receber a localização do usuário em tempo real                     | Alta      |            |
+| RF07          | O sistema deve receber a localização do usuário em tempo real                                              | Alta      |            |
 
 ## 1.3 Requisitos Não Funcionais
 | Identificador | Descrição                                                                                    | Depende de |
