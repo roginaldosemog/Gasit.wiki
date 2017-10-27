@@ -27,5 +27,9 @@
 | - Implementar pagina de login           | 16/10        | 28/10       |
 | - Preparar apresentação                 | 29/10        | 31/10       |
 | _**Apresentação Final**_                | _**02/11**_  | _**29/11**_ |
-| - ------------------------------------- | ------------ | ----------- |
+| - Aprimorar design do app               | 02/11        | 22/11       |
+| - Implementar servidor                  | 02/11        | 10/11       |
+| - Implementar localização               | 10/11        | 22/11       |
+| - Implementar notificações locais       | 10/11        | 22/11       |
+| - Planejar mídias                       | 22/11        | 24/11       |
 | - Preparar apresentação                 | 26/11        | 28/11       |
