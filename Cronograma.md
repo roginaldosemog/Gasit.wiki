@@ -18,7 +18,13 @@
 | - Atualizar repositório                 | 01/10        | 03/10       |
 | - Preparar apresentação                 | 01/10        | 03/10       |
 | _**PC3**_                               | _**05/10**_  | _**01/11**_ |
-| - ------------------------------------- | ------------ | ----------- |
+| - Atualizar modelos                     | 05/10        | 11/10       |
+| - Definir frentes de trabalho           | 05/10        | 11/10       |
+| - Protótipo visual do app               | 05/10        | 28/10       |
+| - Gerar esqueleto do app                | 11/10        | 16/10       |
+| - Implementar lista de postos           | 16/10        | 28/10       |
+| - Implementar cadastro de posto         | 16/10        | 28/10       |
+| - Implementar pagina de login           | 16/10        | 28/10       |
 | - Preparar apresentação                 | 29/10        | 31/10       |
 | _**Apresentação Final**_                | _**02/11**_  | _**29/11**_ |
 | - ------------------------------------- | ------------ | ----------- |
