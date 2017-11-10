@@ -2,4 +2,4 @@
 
 ### Modelo de Dados
 
-<p align="center">[[images/modelodedados.jpeg]]<p>
+<p align="center">[[images/MER.png]]<p>
